@@ -1,6 +1,6 @@
 # Buddiez
 
-A creative studio and product lab from Aotearoa. We make apps, films, music and media, and we run our own projects.
+A creative studio and product lab from Aotearoa New Zealand. We make apps, films, music and media, and we run our own projects.
 
 **BUILD · CREATE · SHARE**
 
