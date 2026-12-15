@@ -9,6 +9,7 @@ A creative studio and product lab from Aotearoa New Zealand. We make apps, films
 - **[Good Feed](https://goodfeed.nz)**: new recipes on your chosen rhythm, with a market list and one cooking technique each time. Vegetarian, vegan and gluten-free.
 - **[Clocked](https://clocked.today)**: a new song to guess every day. One clip, a few tries, then come back tomorrow.
 - **[Holler](https://holler.buddiez.nz)**: highlight text anywhere on your Mac, tap left Shift and hear it read aloud in a natural voice.
+- **[Handscape](https://handscape.health)**: Korean hand acupressure, guided by your camera. Find each point on your palm and press in time with your breath.
 
 ## Say kia ora
 
